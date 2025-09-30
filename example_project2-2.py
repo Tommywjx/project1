@@ -5,7 +5,7 @@ def main():
         price = get_bitcoin_price()
         print(f"💰 Current Bitcoin Price: ${price}")
     except Exception as e:
-        print("Error:", e)
+        print("Error:", e) #epvuiobdoivwevhehviswieib
 
 if __name__ == "__main__":
     main()
